@@ -1,0 +1,229 @@
+:root{
+--teal:#14b8a6;
+--dark:#0f172a;
+--gray:#64748b;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+color:var(--dark);
+line-height:1.6;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+border-bottom:1px solid #e2e8f0;
+background:white;
+}
+
+.logo img{
+height:45px;
+}
+
+.nav-links{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+.nav-links a{
+text-decoration:none;
+color:var(--dark);
+font-weight:500;
+}
+
+.nav-links a:hover{
+color:var(--teal);
+}
+
+/* HERO */
+
+.hero{
+background-image:linear-gradient(rgba(0,0,0,0.45),rgba(20,184,166,0.35)),url("waste-facility.jpg");
+background-size:cover;
+background-position:center;
+min-height:70vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:40px;
+}
+
+.hero h1{
+font-size:42px;
+max-width:800px;
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:700px;
+}
+
+/* METRICS */
+
+.metrics{
+padding:60px 8%;
+text-align:center;
+}
+
+.metric-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.metric-grid h3{
+color:var(--teal);
+font-size:34px;
+}
+
+/* CHART */
+
+.charts{
+padding:60px 8%;
+text-align:center;
+}
+
+.charts canvas{
+max-width:420px;
+margin:auto;
+}
+
+/* SYSTEMIC CHALLENGES */
+
+.problem{
+padding:80px 8%;
+background:#f8fafc;
+}
+
+.problem h2{
+text-align:center;
+margin-bottom:40px;
+}
+
+.problem .info{
+max-width:900px;
+margin:auto;
+}
+
+.problem .info h3{
+margin-top:25px;
+color:var(--teal);
+}
+
+.problem .info p{
+margin-top:6px;
+color:var(--gray);
+}
+
+/* PAGE TITLE */
+
+.page-hero{
+text-align:center;
+padding:70px 8% 20px 8%;
+}
+
+.page-hero h1{
+font-size:36px;
+}
+
+/* PIPELINE */
+
+.pipeline{
+padding:20px 8% 80px 8%;
+max-width:1000px;
+margin:auto;
+}
+
+.pipeline-subtitle{
+text-align:center;
+font-size:20px;
+color:var(--gray);
+margin-bottom:40px;
+}
+
+/* PIPELINE STEPS */
+
+.pipeline-step{
+border-left:6px solid var(--teal);
+padding:26px;
+margin-bottom:24px;
+background:#f8fafc;
+border-radius:6px;
+cursor:pointer;
+transition:0.25s;
+}
+
+.pipeline-step:hover{
+transform:translateX(6px);
+background:#f1f5f9;
+}
+
+.pipeline-step h3{
+font-size:24px;
+margin-bottom:8px;
+}
+
+.pipeline-step p{
+font-size:16px;
+color:var(--gray);
+}
+
+.extra-info{
+display:none;
+margin-top:14px;
+font-size:15px;
+color:#475569;
+}
+
+/* CONTACT */
+
+.contact{
+padding:80px;
+text-align:center;
+}
+
+form{
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,textarea,select{
+padding:12px;
+border:1px solid #ccc;
+}
+
+button{
+background:var(--teal);
+border:none;
+padding:12px;
+color:white;
+cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:40px;
+border-top:1px solid #e2e8f0;
+margin-top:60px;
+}
